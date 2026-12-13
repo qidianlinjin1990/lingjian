@@ -1,4 +1,4 @@
-# linjianX
+# lingjianX
 # 聆鉴X
 
 **听见世界，看懂屏幕。**
